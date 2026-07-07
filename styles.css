@@ -1,0 +1,292 @@
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+button{
+    font:inherit;
+    cursor:pointer;
+    border:none;
+}
+
+/* ===========================
+   ROOT
+=========================== */
+
+:root{
+
+    --green500:hsl(158,36%,37%);
+    --green700:hsl(158,42%,18%);
+
+    --black:hsl(212,21%,14%);
+    --grey:hsl(228,12%,48%);
+    --cream:hsl(30,38%,92%);
+    --white:hsl(0,0%,100%);
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    background:var(--cream);
+
+    font-family:'Montserrat',sans-serif;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:20px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.card{
+
+    background:var(--white);
+
+    max-width:600px;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.card-image{
+
+    width:100%;
+    height:100%;
+
+}
+
+.card-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.card-content{
+
+    padding:32px;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.category{
+
+    color:var(--grey);
+
+    letter-spacing:5px;
+
+    font-size:12px;
+
+    text-transform:uppercase;
+
+    margin-bottom:22px;
+
+}
+
+h1{
+
+    font-family:'Fraunces',serif;
+
+    color:var(--black);
+
+    font-size:34px;
+
+    line-height:1;
+
+    margin-bottom:24px;
+
+}
+
+.description{
+
+    color:var(--grey);
+
+    font-size:14px;
+
+    line-height:1.8;
+
+    margin-bottom:28px;
+
+}
+
+/* ===========================
+   PRICE
+=========================== */
+
+.price{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:28px;
+
+}
+
+.current-price{
+
+    color:var(--green500);
+
+    font-family:'Fraunces',serif;
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.old-price{
+
+    color:var(--grey);
+
+    text-decoration:line-through;
+
+    font-size:13px;
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+
+    background:var(--green500);
+
+    color:var(--white);
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:8px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:var(--green700);
+
+}
+
+button img{
+
+    width:16px;
+
+    height:16px;
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:650px){
+
+.card{
+
+    grid-template-columns:1fr;
+
+    max-width:345px;
+
+}
+
+.card-content{
+
+    padding:24px;
+
+}
+
+.card-image img{
+
+    height:240px;
+
+}
+
+h1{
+
+    font-size:32px;
+
+}
+
+.description{
+
+    margin-bottom:24px;
+
+}
+
+.price{
+
+    margin-bottom:22px;
+
+}
+
+}
